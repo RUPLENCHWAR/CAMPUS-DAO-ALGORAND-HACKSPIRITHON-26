@@ -88,10 +88,6 @@ Simply open `frontend/index.html` in your browser.
 
 ---
 
-## 🏆 Hackathon Checklist
--   [x] **Real Blockchain Usage**: Transactions are real, on TestNet.
--   [x] **Smart Contracts**: 3 Custom PyTeal contracts.
--   [x] **NFT Integration**: Real ASA minting and transfer logic.
--   [x] **Completeness**: End-to-end flow works.
 
-*Built with ❤️ by Team BUG BUSTERS*
+
+*Built by Team BUG BUSTERS*
