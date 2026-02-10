@@ -4,7 +4,7 @@
 > **Track:** Track 1: Future of Finance  
 > **Team Name:** BUG BUSTERS  
 > **Team Members:** Rohan Uplenchwar, Vedika Mali, Anshul Maddiwar  
-> **Status:** 100% Complete & Deployed on TestNet
+
 
 ## 🚀 Project Overview
 **CampusPay DAO** is a decentralized application built on **Algorand** to modernize campus finance. It directly addresses the **"Future of Finance"** track by eliminating centralized intermediaries for student expenses, event funding, and ticketing.
