@@ -26,25 +26,6 @@ This aligns perfectly with **Track 1**, focusing on "real campus use cases, low 
 -   **Languages**: PyTeal (Smart Contracts), Python (Backend), JavaScript (Frontend)
 -   **Tools**: VS Code, AlgoNode, Pera Wallet
 
-## 📂 Project Structure
-```
-CampusPay-DAO/
-├── contracts/          # PyTeal Smart Contracts
-│   ├── expense_split.py
-│   ├── fund_lock.py
-│   └── nft_ticket.py
-├── backend/            # Deployment & Minting Scripts
-│   ├── deploy_contracts.py
-│   └── create_nft.py
-├── frontend/           # User Interface
-│   ├── index.html      # Main Dashboard
-│   ├── wallet.js       # Wallet Logic
-│   ├── config.json     # Auto-generated App IDs
-└── docs/               # Architecture Diagrams
-```
-
----
-
 ## ⚡ Deployment Guide (How to Run)
 
 ### Prerequisites
